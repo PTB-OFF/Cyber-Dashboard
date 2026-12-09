@@ -1,5 +1,155 @@
 [
   {
+    "published_at": "2026-12-09T17:28:54+00:00",
+    "date": "09-12-2026 17:28 UTC",
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "description": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T14:54:01+00:00",
+    "date": "09-12-2026 14:54 UTC",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "description": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+    "source": "The Hacker News",
+    "type": "CVE",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T14:27:04+00:00",
+    "date": "09-12-2026 14:27 UTC",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "description": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T12:40:00+00:00",
+    "date": "09-12-2026 12:40 UTC",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "description": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "MEDIUM"
+  },
+  {
+    "published_at": "2026-12-09T11:30:00+00:00",
+    "date": "09-12-2026 11:30 UTC",
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "description": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T11:26:24+00:00",
+    "date": "09-12-2026 11:26 UTC",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "description": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+    "source": "The Hacker News",
+    "type": "CVE",
+    "severity": "HIGH"
+  },
+  {
+    "published_at": "2026-12-09T11:07:42+00:00",
+    "date": "09-12-2026 11:07 UTC",
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "description": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T07:04:21+00:00",
+    "date": "09-12-2026 07:04 UTC",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "description": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T06:42:54+00:00",
+    "date": "09-12-2026 06:42 UTC",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+    "source": "The Hacker News",
+    "type": "CVE",
+    "severity": "HIGH"
+  },
+  {
+    "published_at": "2026-12-09T06:22:36+00:00",
+    "date": "09-12-2026 06:22 UTC",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "description": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-09T06:22:09+00:00",
+    "date": "09-12-2026 06:22 UTC",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "description": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "HIGH"
+  },
+  {
+    "published_at": "2026-12-09T04:52:38+00:00",
+    "date": "09-12-2026 04:52 UTC",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "description": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-08T16:41:03+00:00",
+    "date": "08-12-2026 16:41 UTC",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-08T13:31:48+00:00",
+    "date": "08-12-2026 13:31 UTC",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-08T12:50:20+00:00",
+    "date": "08-12-2026 12:50 UTC",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
     "published_at": "2026-12-08T11:39:46+00:00",
     "date": "08-12-2026 11:39 UTC",
     "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
