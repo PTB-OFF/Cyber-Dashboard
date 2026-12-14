@@ -1,5 +1,115 @@
 [
   {
+    "published_at": "2026-12-14T17:01:55+00:00",
+    "date": "14-12-2026 17:01 UTC",
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "description": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T16:52:05+00:00",
+    "date": "14-12-2026 16:52 UTC",
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "description": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+    "source": "The Hacker News",
+    "type": "Ransomware",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T15:37:39+00:00",
+    "date": "14-12-2026 15:37 UTC",
+    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "description": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T13:16:33+00:00",
+    "date": "14-12-2026 13:16 UTC",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "description": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "HIGH"
+  },
+  {
+    "published_at": "2026-12-14T13:16:08+00:00",
+    "date": "14-12-2026 13:16 UTC",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "description": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T11:40:03+00:00",
+    "date": "14-12-2026 11:40 UTC",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "description": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T10:59:08+00:00",
+    "date": "14-12-2026 10:59 UTC",
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "description": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T10:03:00+00:00",
+    "date": "14-12-2026 10:03 UTC",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "description": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+    "source": "The Hacker News",
+    "type": "CVE",
+    "severity": "MEDIUM"
+  },
+  {
+    "published_at": "2026-12-14T09:28:23+00:00",
+    "date": "14-12-2026 09:28 UTC",
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "description": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-14T07:57:25+00:00",
+    "date": "14-12-2026 07:57 UTC",
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "description": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+    "source": "The Hacker News",
+    "type": "CVE",
+    "severity": "HIGH"
+  },
+  {
+    "published_at": "2026-12-14T07:48:35+00:00",
+    "date": "14-12-2026 07:48 UTC",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "description": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "HIGH"
+  },
+  {
     "published_at": "2026-12-13T06:14:43+00:00",
     "date": "13-12-2026 06:14 UTC",
     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
