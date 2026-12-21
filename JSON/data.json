@@ -1,5 +1,35 @@
 [
   {
+    "published_at": "2026-12-21T11:30:25+00:00",
+    "date": "21-12-2026 11:30 UTC",
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "description": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-21T11:30:00+00:00",
+    "date": "21-12-2026 11:30 UTC",
+    "title": "Your Post-Quantum Migration Needs Five Deadlines",
+    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "description": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "LOW"
+  },
+  {
+    "published_at": "2026-12-21T07:27:23+00:00",
+    "date": "21-12-2026 07:27 UTC",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "description": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+    "source": "The Hacker News",
+    "type": "Other",
+    "severity": "MEDIUM"
+  },
+  {
     "published_at": "2026-12-19T07:23:54+00:00",
     "date": "19-12-2026 07:23 UTC",
     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
